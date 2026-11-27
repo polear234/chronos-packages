@@ -1,0 +1,7 @@
+{
+  "name": "json",
+  "version": "1.0.0",
+  "description": "JSON 解析与生成",
+  "author": "Chronos Contributors",
+  "main": "index.chr"
+}
