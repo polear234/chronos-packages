@@ -1,31 +1,31 @@
-# Chronos 第三方包仓库
+# Chronospp 第三方包仓库
 
-Chronos 脚本语言的可选扩展包。每个包是一个 `.chm` 文件（tar.gz + manifest.json）。
+Chronospp 脚本语言的可选扩展包。每个包是一个 `.chm` 文件（tar.gz + manifest.json）。
 
 ## 安装
 
 ```bash
-chr install json        # 从本仓库拉取并安装
-chr install string
-chr install http
+chpp install json        # 从本仓库拉取并安装
+chpp install string
+chpp install http
 ```
 
 也可以下载 `.chm` 文件后本地安装：
 
 ```bash
-chr install json.chm
+chpp install json.chm
 ```
 
 查看已安装：
 
 ```bash
-chr packages
+chpp packages
 ```
 
 卸载：
 
 ```bash
-chr uninstall json
+chpp uninstall json
 ```
 
 ## 可用包
@@ -40,7 +40,7 @@ chr uninstall json
 
 ## json
 
-```chronos
+```chpp
 import "json"
 
 // 解析
@@ -63,7 +63,7 @@ print(text)               // {"x":1,"y":"hi"}
 
 ## string
 
-```chronos
+```chpp
 import "string"
 
 string.capitalize("hello")        // Hello
@@ -88,11 +88,11 @@ string.count("banana", "an")      // 2
 
 依赖系统的 `curl` 或 `wget`（自动检测）。
 
-```chronos
+```chpp
 import "http"
 
 // GET
-let r = http.get("https://api.github.com/repos/polear234/chronos")
+let r = http.get("https://api.github.com/repos/polear234/chronospp")
 print(r["code"])     // 0 表示成功
 print(r["body"])     // 响应内容
 print(r["err"])      // 错误输出
@@ -116,7 +116,7 @@ let r5 = http.download("https://example.com/file.zip", "/tmp/file.zip")
 
 ## 自己写包
 
-看 [Chronos 模块开发指南](https://github.com/polear234/chronos/blob/master/docs/MODULES.md)。
+看 [Chronos 模块开发指南](https://github.com/polear234/chronospp/blob/master/docs/MODULES.md)。
 
 基本步骤：
 
